@@ -1,6 +1,7 @@
 h1{color: blue;
     font-size:24px;
     background-color: lightgray;
+    font-family: Arial;
 }
 
 
@@ -11,7 +12,7 @@ li{
 }
 
 form{
-    background-color: lightblue;
+    background-color: rgb(160, 170, 174);
     padding: 10px;
     border-radius: 5px;
 }
